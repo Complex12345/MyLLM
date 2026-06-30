@@ -1,0 +1,10 @@
+[project]
+name = "myllm"
+version = "0.1.0"
+description = "A GPT style LLM implmented in python from scratch"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "tiktoken>=0.13.0",
+    "torch>=2.12.1",
+]
